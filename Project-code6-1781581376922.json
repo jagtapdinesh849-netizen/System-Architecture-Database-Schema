@@ -1,0 +1,57 @@
+{
+	"info": {
+		"_postman_id": "a1b2c3d4-e5f6-7a8b-9c0d-1e2f3a4b5c6d",
+		"name": "GitHub Profile Analyzer API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Analyze & Store Profile",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/api/profiles/gaearon",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "3000",
+					"path": ["api", "profiles", "gaearon"]
+				},
+				"description": "Fetches raw statistics from GitHub, performs calculations for engagement and aging, and updates or logs it into the MySQL instance."
+			},
+			"response": []
+		},
+		{
+			"name": "Fetch All Analyzed Profiles",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/api/profiles",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "3000",
+					"path": ["api", "profiles"]
+				},
+				"description": "Returns a cleanly sorted array of records from the database."
+			},
+			"response": []
+		},
+		{
+			"name": "Get Single Stored Profile Data",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/api/profiles/gaearon",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "3000",
+					"path": ["api", "profiles", "gaearon"]
+				},
+				"description": "Reads the granular cached data and custom insights generated for a specific individual."
+			},
+			"response": []
+		}
+	]
+}

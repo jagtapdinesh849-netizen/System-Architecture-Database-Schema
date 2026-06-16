@@ -1,0 +1,19 @@
+{
+  "name": "github-profile-analyzer",
+  "version": "1.0.0",
+  "description": "Enterprise API service to digest upstream metrics and store synthesized analytical developer insights.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mysql2": "^3.11.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
